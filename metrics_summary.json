@@ -1,0 +1,39 @@
+{
+  "window": "60s",
+  "validation_strategy": "LeaveOneGroupOut by curr_imei (unseen device simulation)",
+  "core_model": {
+    "algorithm": "LightGBM multiclass",
+    "features": "rolling stats + sensor-room proportions + current sensor/employee + unsupervised device calibration",
+    "overall_accuracy_raw": 0.6506,
+    "overall_f1_macro_raw": 0.3507372016622449,
+    "overall_accuracy_smooth5": 0.717,
+    "overall_f1_macro_smooth5": 0.31694222290276086,
+    "fold_metrics": [
+      {
+        "holdout_imei": "IMEI_999999",
+        "n_rows": 75,
+        "accuracy": 0.6266666666666667,
+        "f1_macro": 0.4115384615384615
+      },
+      {
+        "holdout_imei": "IMEI_IPHONE_X",
+        "n_rows": 1655,
+        "accuracy": 0.6398791540785499,
+        "f1_macro": 0.35074850481308995
+      },
+      {
+        "holdout_imei": "IMEI_MOTO_G_OLD",
+        "n_rows": 1607,
+        "accuracy": 0.627255756067206,
+        "f1_macro": 0.3349086243460109
+      },
+      {
+        "holdout_imei": "IMEI_SAMSUNG_S23",
+        "n_rows": 1663,
+        "accuracy": 0.6849067949488875,
+        "f1_macro": 0.36660413126864855
+      }
+    ]
+  },
+  "personalized_model_note": "With patient_id included (same validation), observed ~0.8774 accuracy / 0.4437 macro-F1 in ad-hoc experiment. Use as optional personalization layer, not as sole signal for generalization."
+}
