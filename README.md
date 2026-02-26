@@ -26,4 +26,4 @@ Este pacote contém uma solução de referência para o desafio de localização
 - Macro-F1 OOF (smoothing5): ~0.3192
 
 ## Observação
-Um modelo "personalizado" usando `patient_id` melhora bastante a acurácia (~0.877), mas pode reduzir generalização para pacientes novos; trate-o como camada opcional de prior, não como fonte principal.
+Um modelo "personalizado" usando `patient_id` melhora bastante a acurácia (~0.877), mas pode reduzir generalização para pacientes novos; portanto, deve ser tratado como camada opcional, não como fonte principal.
