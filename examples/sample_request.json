@@ -1,0 +1,25 @@
+{
+  "telemetry": [
+    {
+      "timestamp": "2025-01-01 08:00:01",
+      "patient_id": "patient_1",
+      "imei": "IMEI_SAMSUNG_S23",
+      "employee_id": "func_01",
+      "sensor_latlong": "-5.809, -35.208",
+      "sensor_room": "Corredor",
+      "rssi": -82.0
+    },
+    {
+      "timestamp": "2025-01-01 08:00:15",
+      "patient_id": "patient_1",
+      "imei": "IMEI_SAMSUNG_S23",
+      "employee_id": "func_01",
+      "sensor_latlong": "-5.809, -35.208",
+      "sensor_room": "Corredor",
+      "rssi": -79.0
+    }
+  ],
+  "window_seconds": 60,
+  "return_debug": false,
+  "smoothing_window": 5
+}
